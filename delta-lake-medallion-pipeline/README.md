@@ -18,7 +18,7 @@ A Bronze, Silver and Gold pipeline on Databricks that loads sales, employee and 
 
 ## Run it
 
-Run `medallion_etl.ipynb` on Databricks with `sales.csv`, `employees.csv` and `departments.csv` in `/Volumes/workspace/default/pyspark_project1_data`.
+Upload the three CSV files in `data/` (synthetic practice data) to `/Volumes/workspace/default/pyspark_project1_data`, then run `medallion_etl.ipynb` on Databricks.
 
 ## Limitations
 
